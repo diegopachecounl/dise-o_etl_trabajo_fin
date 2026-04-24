@@ -1,0 +1,24 @@
+{
+  "expectation_suite_name": "users_critical_suite",
+  "expectations": [
+    {
+      "expectation_type": "expect_table_row_count_to_be_between",
+      "kwargs": {"min_value": 1},
+      "meta": {"description": "La tabla de usuarios no debe estar vacía", "severity": "CRITICAL"}
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {"column": "user_id"},
+      "meta": {"description": "El ID de usuario es obligatorio", "severity": "CRITICAL"}
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_unique",
+      "kwargs": {"column": "user_id"},
+      "meta": {"description": "El ID de usuario debe ser único", "severity": "CRITICAL"}
+    }
+  ],
+  "meta": {
+    "great_expectations_version": "0.17.15",
+    "description": "Validaciones de integridad técnica para usuarios"
+  }
+}

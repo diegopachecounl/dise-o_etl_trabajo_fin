@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: prod
+    database: db_warehouse
+    schema: prod
+    tables:
+      - name: raw_users
+        description: "Datos de usuarios publicados tras validación WAP y Spark"
+        columns:
+          - name: user_id

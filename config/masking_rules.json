@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "transaction_id": {
+            "type": "mask_transaction_id",
+            "params": {
+                "visible_digits": 4,
+                "mask_char": "*"
+            }
+        },
+        "email": {
+            "type": "mask_email",
+            "params": {
+                "visible_chars": 2
+            }
+        },
+        "ip_address": {
+            "type": "hash_field",
+            "params": {
+                "algorithm": 256
+            }
+        }
+    },
+    "default_action": "keep_original"
+}
